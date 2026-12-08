@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 634de6343e31d3147945550b67673f75, type: 3}
+  m_Name: Continue Popup Database
+  m_EditorClassIdentifier: 
+  data:
+  - type: 0
+    title: 继续？
+    description: 加 5 步继续玩？
+    icon: {fileID: 21300000, guid: 7369ca0e96d50474fac46e53bf3d31c1, type: 3}
+    coins: 50
+    rewardCount: 5
+  - type: 1
+    title: 没有可消除的方块！
+    description: 用「换色」继续！
+    icon: {fileID: 21300000, guid: daa68dc89675ee344a5016465fce2b5c, type: 3}
+    coins: 40
+    rewardCount: 0

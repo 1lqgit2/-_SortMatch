@@ -1,0 +1,67 @@
+# ─────────────────────────────────────────────
+# Unity 6 (6000) 标准忽略规则 ——《色块排序 SortMatch》
+# ─────────────────────────────────────────────
+
+# ── Unity 自动生成的目录 ──
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Aa]ssets/[Aa]ssetStoreTools*
+
+# ── Unity 自动生成的工程文件 ──
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.vscode/
+.idea/
+
+# ── Unity 崩溃报告与缓存 ──
+sysinfo.txt
+crashlytics-build.properties
+/[Aa]ssets/StreamingAssets/aa*
+
+# ── 构建产物与打包输出 ──
+/[Ww]eb[Gg][Ll]/
+/tt-minigame/
+/tt-minigame-*/
+/BuildSizeReport.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# ── 混淆器（OPS）输出日志 ──
+/[Aa]ssets/OPS/Obfuscator/Log/
+/[Aa]ssets/OPS/Obfuscator/Logs/
+/[Aa]ssets/OPS/Obfuscator/Log.meta
+/[Aa]ssets/OPS/Obfuscator/Logs.meta
+
+# ── EDM4U / Firebase 等下载的包缓存（可重新解析下载） ──
+/[Aa]ssets/**/*.tgz
+
+# ── 本地临时/备份/工具缓存目录 ──
+_backup*/
+*~/
+.workbuddy/
+.DS_Store
+Thumbs.db
+*.tmp
+*_tmp.*
+*.orig

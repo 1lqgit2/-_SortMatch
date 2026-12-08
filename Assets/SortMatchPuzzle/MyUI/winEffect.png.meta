@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: feca52aa986167b41bb2df6d856dcb53
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2019253930356473553
+    second: winEffect_0
+  - first:
+      213: 4443472071472550399
+    second: winEffect_1
+  - first:
+      213: -2430955450841800045
+    second: winEffect_2
+  - first:
+      213: -7552073201329753803
+    second: winEffect_3
+  - first:
+      213: 2578460584402666771
+    second: winEffect_4
+  - first:
+      213: 7203338556273677157
+    second: winEffect_5
+  - first:
+      213: 1139258900151978957
+    second: winEffect_6
+  - first:
+      213: -6635409752048261914
+    second: winEffect_7
+  - first:
+      213: 4241315316522685730
+    second: winEffect_8
+  - first:
+      213: -201409502063082088
+    second: winEffect_9
+  - first:
+      213: -4289575257063872376
+    second: winEffect_10
+  - first:
+      213: 5877617794091925855
+    second: winEffect_11
+  - first:
+      213: -5477482436548755763
+    second: winEffect_12
+  - first:
+      213: 7835436860632150863
+    second: winEffect_13
+  - first:
+      213: 3446560408674649740
+    second: winEffect_14
+  - first:
+      213: -1415931557156015863
+    second: winEffect_15
+  - first:
+      213: 4045992144826627920
+    second: winEffect_16
+  - first:
+      213: 8717287952850241702
+    second: winEffect_17
+  - first:
+      213: 7645601036791260824
+    second: winEffect_18
+  - first:
+      213: -1464457352803095243
+    second: winEffect_19
+  - first:
+      213: 7877799940951316943
+    second: winEffect_20
+  - first:
+      213: 723349743331259791
+    second: winEffect_21
+  - first:
+      213: -4154207863009886922
+    second: winEffect_22
+  - first:
+      213: 5665096075087590903
+    second: winEffect_23
+  - first:
+      213: 3180906162201074456
+    second: winEffect_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: winEffect_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 836
+        width: 196
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f218ac1bf3b2af3e0800000000000000
+      internalID: -2019253930356473553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_1
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 837
+        width: 194
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff19d757e426aad30800000000000000
+      internalID: 4443472071472550399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_2
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 835
+        width: 192
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39266cfa5e2834ed0800000000000000
+      internalID: -2430955450841800045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_3
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 834
+        width: 176
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5313efc9f65a13790800000000000000
+      internalID: -7552073201329753803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_4
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 827
+        width: 177
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315caa08d3888c320800000000000000
+      internalID: 2578460584402666771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_5
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 632
+        width: 196
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5635193804667f360800000000000000
+      internalID: 7203338556273677157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_6
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 629
+        width: 192
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbc2c20fe57fcf00800000000000000
+      internalID: 1139258900151978957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_7
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 627
+        width: 193
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e420068cf94ae3a0800000000000000
+      internalID: -6635409752048261914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_8
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 628
+        width: 177
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22512c51fcd2cda30800000000000000
+      internalID: 4241315316522685730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_9
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 622
+        width: 177
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895442fff13743df0800000000000000
+      internalID: -201409502063082088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_10
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 427
+        width: 196
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8882765e70e5874c0800000000000000
+      internalID: -4289575257063872376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_11
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 424
+        width: 192
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f514d562e3e719150800000000000000
+      internalID: 5877617794091925855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_12
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 422
+        width: 192
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcef112beb21cf3b0800000000000000
+      internalID: -5477482436548755763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_13
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 423
+        width: 175
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f433bf19f401dbc60800000000000000
+      internalID: 7835436860632150863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_14
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 418
+        width: 177
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c864af75e64a4df20800000000000000
+      internalID: 3446560408674649740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_15
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 224
+        width: 196
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901337d20c9995ce0800000000000000
+      internalID: -1415931557156015863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_16
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 221
+        width: 194
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057796c4b60462830800000000000000
+      internalID: 4045992144826627920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_17
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 218
+        width: 194
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a84e6af4370af870800000000000000
+      internalID: 8717287952850241702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_18
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 220
+        width: 175
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8962d4482a1aa1a60800000000000000
+      internalID: 7645601036791260824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_19
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 215
+        width: 177
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d6671fbc33dabe0800000000000000
+      internalID: -1464457352803095243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_20
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 20
+        width: 196
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc91ff3de41935d60800000000000000
+      internalID: 7877799940951316943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_21
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 17
+        width: 192
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8531a352cad90a00800000000000000
+      internalID: 723349743331259791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_22
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 14
+        width: 194
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d392265f94956c0800000000000000
+      internalID: -4154207863009886922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_23
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 16
+        width: 177
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f53e068dd67e9e40800000000000000
+      internalID: 5665096075087590903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winEffect_24
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 5
+        width: 177
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b98d52d49d42c20800000000000000
+      internalID: 3180906162201074456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      winEffect_0: -2019253930356473553
+      winEffect_1: 4443472071472550399
+      winEffect_10: -4289575257063872376
+      winEffect_11: 5877617794091925855
+      winEffect_12: -5477482436548755763
+      winEffect_13: 7835436860632150863
+      winEffect_14: 3446560408674649740
+      winEffect_15: -1415931557156015863
+      winEffect_16: 4045992144826627920
+      winEffect_17: 8717287952850241702
+      winEffect_18: 7645601036791260824
+      winEffect_19: -1464457352803095243
+      winEffect_2: -2430955450841800045
+      winEffect_20: 7877799940951316943
+      winEffect_21: 723349743331259791
+      winEffect_22: -4154207863009886922
+      winEffect_23: 5665096075087590903
+      winEffect_24: 3180906162201074456
+      winEffect_3: -7552073201329753803
+      winEffect_4: 2578460584402666771
+      winEffect_5: 7203338556273677157
+      winEffect_6: 1139258900151978957
+      winEffect_7: -6635409752048261914
+      winEffect_8: 4241315316522685730
+      winEffect_9: -201409502063082088
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

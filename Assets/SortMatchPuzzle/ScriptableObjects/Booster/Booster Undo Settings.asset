@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8748e023593da81439af6e66723a1973, type: 3}
+  m_Name: Booster Undo Settings
+  m_EditorClassIdentifier: 
+  type: 2
+  icon: {fileID: 21300000, guid: 7369ca0e96d50474fac46e53bf3d31c1, type: 3}
+  inActiveIcon: {fileID: 21300000, guid: 1b1a65b6014daa944a328e5e6a918d8a, type: 3}
+  behaviorPrefab: {fileID: 8456264894256104010, guid: b3be10bfc78cc2c4c83609e046a9abf9, type: 3}
+  title: 撤销
+  description: 撤销上一步操作！
+  unlockLevel: 8
+  noOfClaim: 3
+  coins: 30
+  noOfBuy: 2

@@ -1,0 +1,22 @@
+<linker>
+  <!--
+    只保留通过 .asset 序列化引用的 ScriptableObject 类型，
+    防止 IL2CPP High 裁剪后运行时出现 "The referenced script is missing" /
+    "different serialization layout when loading"。
+  -->
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="SortMatchPuzzle.ChallengeTutorialDatabase" preserve="all" />
+    <type fullname="SortMatchPuzzle.ChallengeTutorialData" preserve="all" />
+    <type fullname="SortMatchPuzzle.ColorPalette" preserve="all" />
+    <type fullname="SortMatchPuzzle.ColorPalette+ColorData" preserve="all" />
+    <type fullname="SortMatchPuzzle.ContinuePopupDatabase" preserve="all" />
+    <type fullname="SortMatchPuzzle.ContinuePopupData" preserve="all" />
+    <type fullname="SortMatchPuzzle.SuccessErrorDatabase" preserve="all" />
+    <type fullname="SortMatchPuzzle.SuccessError" preserve="all" />
+    <type fullname="SortMatchPuzzle.BackgroundSkinDatabase" preserve="all" />
+    <type fullname="SortMatchPuzzle.BackgroundSkinData" preserve="all" />
+    <type fullname="SortMatchPuzzle.BoosterDatabase" preserve="all" />
+    <type fullname="SortMatchPuzzle.BoosterData" preserve="all" />
+    <type fullname="SortMatchPuzzle.PaletteManager" preserve="all" />
+  </assembly>
+</linker>

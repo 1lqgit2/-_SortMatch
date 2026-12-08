@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd79eff200d0758479b96b52561fe4e1, type: 3}
+  m_Name: BackgroundSkinDatabase
+  m_EditorClassIdentifier: 
+  skins:
+  - id: 15
+    image: {fileID: 21300000, guid: e65ab4d11cb0e7147aa17b1c6c7b5560, type: 3}
+    unlockType: 0
+    unlockValue: 1
+  - id: 11
+    image: {fileID: 21300000, guid: 4b16011c2a77b3a4aa5157b505ca1e61, type: 3}
+    unlockType: 0
+    unlockValue: 21
+  - id: 12
+    image: {fileID: 21300000, guid: c99ca7f305530484d8e591712b2fa949, type: 3}
+    unlockType: 0
+    unlockValue: 32
+  - id: 18
+    image: {fileID: 21300000, guid: 98f7effd078d29142a28320d020b0aa9, type: 3}
+    unlockType: 0
+    unlockValue: 45
+  - id: 5
+    image: {fileID: 21300000, guid: fc06561e7d206e342b6e719aae201c44, type: 3}
+    unlockType: 0
+    unlockValue: 68
+  - id: 20
+    image: {fileID: 21300000, guid: 42fe99a1a6ccd0849af6367f0732b25e, type: 3}
+    unlockType: 0
+    unlockValue: 78
+  - id: 6
+    image: {fileID: 21300000, guid: 8ee4e2e80455d3945be2f02acd2c9685, type: 3}
+    unlockType: 0
+    unlockValue: 100
+  - id: 9
+    image: {fileID: 21300000, guid: 4055b45f2422cff4da71319508a36284, type: 3}
+    unlockType: 0
+    unlockValue: 145
+  - id: 4
+    image: {fileID: 21300000, guid: 832b9d340d223dd41b310957c7966ebd, type: 3}
+    unlockType: 0
+    unlockValue: 232
+  - id: 10
+    image: {fileID: 21300000, guid: b58930d129609544694f4466b69a075f, type: 3}
+    unlockType: 0
+    unlockValue: 365
+  - id: 19
+    image: {fileID: 21300000, guid: 013937883b5b3c543af97c1444c8e736, type: 3}
+    unlockType: 0
+    unlockValue: 450
+  - id: 3
+    image: {fileID: 21300000, guid: 67a02d35f9eb1194897808dd305db2fa, type: 3}
+    unlockType: 0
+    unlockValue: 560
+  - id: 21
+    image: {fileID: 21300000, guid: b019dc784dec05e4f8264e24353e5a3f, type: 3}
+    unlockType: 0
+    unlockValue: 700
+  - id: 14
+    image: {fileID: 21300000, guid: 1626722eea750b442918d86c9b5da7cb, type: 3}
+    unlockType: 0
+    unlockValue: 850
+  - id: 22
+    image: {fileID: 21300000, guid: df6f99ad5a528744f98c7d1e15745576, type: 3}
+    unlockType: 0
+    unlockValue: 999
+  - id: 17
+    image: {fileID: 21300000, guid: 6a9758edc55378f4c87449ce8445c99d, type: 3}
+    unlockType: 1
+    unlockValue: 1000
+  - id: 23
+    image: {fileID: 21300000, guid: 50157b14f2697c44fbe248926d36aefa, type: 3}
+    unlockType: 1
+    unlockValue: 1800
+  - id: 16
+    image: {fileID: 21300000, guid: ebe72e239bc58e94c9ddad53523daf4a, type: 3}
+    unlockType: 1
+    unlockValue: 2500

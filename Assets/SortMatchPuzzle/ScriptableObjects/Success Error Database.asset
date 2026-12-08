@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4eecc0c2142e6146ac7f299ce95b0d2, type: 3}
+  m_Name: Success Error Database
+  m_EditorClassIdentifier: 
+  SuccessErrors:
+  - type: 1
+    title: 购买成功！
+    sprite: {fileID: 21300000, guid: c4cedaff2406cd642b9eab6c5ca231bb, type: 3}
+    message: 购买完成！
+  - type: 0
+    title: 购买失败！
+    sprite: {fileID: 21300000, guid: 39a23a1b1b9905c4db56e24395b94971, type: 3}
+    message: 购买失败，请重试！
+  - type: 2
+    title: 网络未连接！
+    sprite: {fileID: 21300000, guid: ce0ac9c37e3cffb40b3b0c3d537582f4, type: 3}
+    message: 网络连接已断开！
+  - type: 3
+    title: 功能未解锁！
+    sprite: {fileID: 21300000, guid: 688cb0bc50a2cdc409203f1b058b0524, type: 3}
+    message: 第 1 关后解锁该功能！
+  - type: 4
+    title: 网络错误
+    sprite: {fileID: 21300000, guid: 39a23a1b1b9905c4db56e24395b94971, type: 3}
+    message: 请稍后再试！

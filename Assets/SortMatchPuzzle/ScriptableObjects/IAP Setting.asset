@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f5b4eb0b5c831949995480b332cb7a7, type: 3}
+  m_Name: IAP Setting
+  m_EditorClassIdentifier: 
+  iapItems:
+  - androidID: special_offer
+    productKeyType: 1
+    productType: 0
+    price: 9.99
+    shopItem: {fileID: 5861949181810821864, guid: 0a7477514e53aeb4c9ca26f199e769b1, type: 3}
+  - androidID: popular_offer
+    productKeyType: 2
+    productType: 0
+    price: 19.99
+    shopItem: {fileID: 4450655093790206898, guid: ae7978510ed685140ba5d5dbddc5812a, type: 3}
+  - androidID: no_ads
+    productKeyType: 0
+    productType: 1
+    price: 5.99
+    shopItem: {fileID: 2311310830875699773, guid: ae0ae4f753614084fb4328d4f87125c3, type: 3}
+  - androidID: coin_1
+    productKeyType: 3
+    productType: 0
+    price: 2.39
+    shopItem: {fileID: 2357337477172475842, guid: 104b1dd5755d6f5498970de1afdc58d0, type: 3}
+  - androidID: coin_2
+    productKeyType: 4
+    productType: 0
+    price: 4.49
+    shopItem: {fileID: 8143165024454535338, guid: 869cbf61fae70c84c962e908ae012277, type: 3}
+  - androidID: coin_3
+    productKeyType: 5
+    productType: 0
+    price: 11.99
+    shopItem: {fileID: 4572987419002823304, guid: 33885a62a83763b458bdbbf84cf414d9, type: 3}
+  - androidID: coin_4
+    productKeyType: 6
+    productType: 0
+    price: 25.99
+    shopItem: {fileID: 7004232559641498075, guid: b42bf4cfac48c62409e80a323478ab64, type: 3}
+  - androidID: coin_5
+    productKeyType: 7
+    productType: 0
+    price: 49.99
+    shopItem: {fileID: 6299143575363059856, guid: 38b8b77b6b47ea245a7c56053bd2dca8, type: 3}
+  - androidID: coin_6
+    productKeyType: 8
+    productType: 0
+    price: 89.99
+    shopItem: {fileID: 1329521382114663196, guid: 83168295a1145634baef86404287f4d1, type: 3}

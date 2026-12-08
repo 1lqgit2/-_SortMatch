@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfddef04a55bc95479eede394f62dd08, type: 3}
+  m_Name: Booster Database
+  m_EditorClassIdentifier: 
+  boosterData:
+  - type: 0
+    title: 洗牌
+    icon: {fileID: 21300000, guid: cec06858b98d99242ae77627409242fd, type: 3}
+    inActiveIcon: {fileID: 21300000, guid: b91b4c39c0e7e63409d7e8f866821c94, type: 3}
+    description: 打乱一整列方块！
+    coins: 30
+    noOfBuy: 2
+    noOfClaim: 3
+    unlockLevel: 3
+    tutorialMessage: 点一下「洗牌」来选中它！
+  - type: 1
+    title: 换色
+    icon: {fileID: 21300000, guid: daa68dc89675ee344a5016465fce2b5c, type: 3}
+    inActiveIcon: {fileID: 21300000, guid: 2ea0263b410c64744865d378029b896d, type: 3}
+    description: 改变方块的颜色！
+    coins: 50
+    noOfBuy: 2
+    noOfClaim: 2
+    unlockLevel: 2
+    tutorialMessage: 点一下「换色」来选中它！
+  - type: 2
+    title: 撤销
+    icon: {fileID: 21300000, guid: 7369ca0e96d50474fac46e53bf3d31c1, type: 3}
+    inActiveIcon: {fileID: 21300000, guid: 1b1a65b6014daa944a328e5e6a918d8a, type: 3}
+    description: 撤销上一步操作！
+    coins: 60
+    noOfBuy: 5
+    noOfClaim: 5
+    unlockLevel: 4
+    tutorialMessage: 点一下「撤销」来选中它！
+  - type: 3
+    title: 加盒
+    icon: {fileID: 21300000, guid: eb8f54c8031a80a41bfee2fca23f1ff2, type: 3}
+    inActiveIcon: {fileID: 21300000, guid: b91b4c39c0e7e63409d7e8f866821c94, type: 3}
+    description: 增加一个空盒子！
+    coins: 80
+    noOfBuy: 2
+    noOfClaim: 4
+    unlockLevel: 15
+    tutorialMessage: 点一下「加盒」来选中它！
+  boosters:
+  - {fileID: 11400000, guid: 326975da71589a44db315033c6b7f83d, type: 2}
+  - {fileID: 11400000, guid: 52783af26307981478c0cc9bddff437c, type: 2}
+  - {fileID: 11400000, guid: b38fcf9c8bc6efd498ded9efdaf6783a, type: 2}
+  - {fileID: 11400000, guid: 1184fe84fe6f0f14f965e35cde3101b5, type: 2}
